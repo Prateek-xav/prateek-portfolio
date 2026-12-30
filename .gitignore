@@ -31,6 +31,7 @@ test-results/
 Thumbs.db
 .idea/
 .vscode/
+.vercel/
 work/
 
 # Distribution exports outside the deployable site
