@@ -1,0 +1,38 @@
+# Local credentials and environment
+.env
+.env.*
+.npmrc
+.netrc
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+secrets*.json
+
+# Private source documents and local 3D authoring files
+*.pdf
+*.blend
+*.blend[0-9]*
+resume/
+resumes/
+private/
+
+# Dependencies, caches, and local tooling
+node_modules/
+.npm-cache/
+.cache/
+coverage/
+dist/
+playwright-report/
+test-results/
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+work/
+
+# Distribution exports outside the deployable site
+*.zip
+*-preview.html

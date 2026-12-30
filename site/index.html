@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c0911">
+  <meta name="description" content="Prateek Kumar builds AI and automation projects, including retrieval-augmented document Q&A, predictive maintenance, and workflow tools.">
+  <title>Prateek Kumar | AI &amp; Automation</title>
+  <link rel="icon" type="image/png" href="./assets/icon.png">
+  <link rel="stylesheet" href="./assets/site.css">
+  <script src="./assets/site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#work">Skip to projects</a>
+  <header class="top">
+    <a class="brand" href="#home" aria-label="Prateek Kumar, home"><span>PK</span> Prateek Kumar</a>
+    <nav aria-label="Main navigation">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main id="home">
+    <div class="showcase" data-showcase>
+      <section class="hero" aria-labelledby="intro-title">
+        <div class="stage" id="stage" role="img" aria-label="3D character wearing headphones, seated at a keyboard">
+          <div class="poster"><img src="./assets/hero.webp" width="770" height="900" alt="" fetchpriority="high" decoding="async"></div>
+        </div>
+        <div class="hero-inner wrap">
+          <div class="hero-name">
+            <p class="kicker">AI &amp; automation</p>
+            <h1 id="intro-title">Prateek<br>Kumar<span>.</span></h1>
+            <p class="intro">I build AI tools for documents, data, and everyday workflows.</p>
+            <a class="button main-button" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-focus">
+            <p class="kicker">How I work</p>
+            <strong>From raw data<br>to useful tools.</strong>
+            <p>Computer Science undergraduate specializing in AI and Machine Learning at Bennett University.</p>
+          </div>
+          <div class="side-copy" aria-hidden="true" inert>
+            <p class="kicker">Selected work</p>
+            <h2>AI in<br>practice.</h2>
+            <p>Ask questions of a PDF, explain machine risk, or automate a recurring task.</p>
+            <a class="text-link" href="#work">See the projects <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <div class="scene-bar wrap">
+          <a href="#work" class="scroll-link"><span aria-hidden="true">↓</span> Scroll to explore</a>
+          <span id="scene-status" hidden>Loading 3D</span>
+          <button type="button" id="scene-toggle" hidden>Retry interactive 3D</button>
+        </div>
+      </section>
+    </div>
+
+    <section class="work wrap" id="work" aria-labelledby="work-title">
+      <p class="kicker">Selected work</p>
+      <div class="section-heading">
+        <h2 id="work-title">Projects</h2>
+        <p>Four builds across generative AI, applied machine learning, and workflow automation.</p>
+      </div>
+      <div class="filters" aria-label="Filter projects" hidden>
+        <button type="button" data-filter="all" aria-pressed="true">All projects</button>
+        <button type="button" data-filter="genai" aria-pressed="false">Generative AI</button>
+        <button type="button" data-filter="ml" aria-pressed="false">ML &amp; vision</button>
+        <button type="button" data-filter="automation" aria-pressed="false">Automation</button>
+      </div>
+      <p id="filter-status" class="visually-hidden" aria-live="polite"></p>
+      <div class="project-grid">
+        <article class="project" data-category="genai">
+          <div class="project-art doc-art" aria-hidden="true">
+            <div class="paper"><span>PDF</span><i></i><i></i><i></i></div>
+            <div class="paper answer"><span>ANSWER</span><i></i><i></i><b>Page citation</b></div>
+          </div>
+          <div class="project-body">
+            <p class="project-kind">Generative AI · RAG</p>
+            <h3>DocLens-RAG</h3>
+            <p>Ask questions about PDFs and get answers with page-level citations.</p>
+            <ul class="tags" aria-label="Key technologies"><li>FastAPI</li><li>ChromaDB</li><li>Groq API</li></ul>
+            <details><summary>Project details <span aria-hidden="true">↗</span></summary>
+              <div class="details-content">
+                <p>I built a PDF question-answering app with retrieval-augmented generation. It searches document embeddings in ChromaDB and includes page-level citations in the answers.</p>
+                <p>The Groq API also powers side-by-side PDF comparison.</p>
+                <p><strong>Stack:</strong> Python, FastAPI, React, ChromaDB, Sentence Transformers, Groq API.</p>
+                <a class="text-link" href="https://github.com/Prateek-xav/DocLens-RAG">View code on GitHub <span aria-hidden="true">↗</span></a>
+              </div>
+            </details>
+          </div>
+        </article>
+        <article class="project" data-category="genai ml">
+          <div class="project-art factory-art" aria-hidden="true">
+            <div class="telemetry"><span>Sensor readings</span><div class="bars"><b style="--bar:24%"></b><b style="--bar:43%"></b><b style="--bar:35%"></b><b style="--bar:57%"></b><b style="--bar:42%"></b><b style="--bar:69%"></b><b style="--bar:53%"></b><b style="--bar:84%"></b><b style="--bar:61%"></b><b style="--bar:91%"></b></div></div>
+            <div class="risk-note"><i></i> Risk explanation</div>
+          </div>
+          <div class="project-body">
+            <p class="project-kind">Applied ML · Explainability</p>
+            <h3>FactoryShield</h3>
+            <p>Flag industrial equipment risks from sensor readings and explain what drove a prediction.</p>
+            <ul class="tags" aria-label="Key technologies"><li>XGBoost</li><li>Isolation Forest</li><li>SHAP</li></ul>
+            <details><summary>Project details <span aria-hidden="true">↗</span></summary>
+              <div class="details-content">
+                <p>I combined XGBoost for failure classification with Isolation Forest for anomaly detection. The app handles a single reading or batch inference from a CSV.</p>
+                <p>SHAP explains risk scores, and a Llama 3.3 70B chatbot runs through the Groq API.</p>
+                <p><strong>Stack:</strong> Python, XGBoost, Isolation Forest, SHAP, Groq API, Supabase.</p>
+              </div>
+            </details>
+          </div>
+        </article>
+        <article class="project" data-category="automation">
+          <div class="project-art deadline-art" aria-hidden="true">
+            <div class="workflow"><span>University LMS</span><b>↓</b><span>Parse dates &amp; IDs</span><b>↓</b><span>Local deadline records</span></div>
+          </div>
+          <div class="project-body">
+            <p class="project-kind">Workflow automation · Browser extension</p>
+            <h3>DeadlineSync</h3>
+            <p>Turn university learning-platform deadlines into structured records in Chrome.</p>
+            <ul class="tags" aria-label="Key technologies"><li>JavaScript</li><li>React</li><li>Chrome Extensions API</li></ul>
+            <details><summary>Project details <span aria-hidden="true">↗</span></summary>
+              <div class="details-content">
+                <p>I built a Chrome extension that extracts event IDs, titles, and due dates from the Bennett University learning management system and stores the records locally.</p>
+                <p>The parser handles date-only entries with a fallback time.</p>
+                <p><strong>Stack:</strong> JavaScript, React, Vite, Chrome Extensions API.</p>
+              </div>
+            </details>
+          </div>
+        </article>
+        <article class="project" data-category="ml">
+          <div class="project-art gesture-art" aria-hidden="true">
+            <div class="vision-frame"><div class="landmarks"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span>Landmark features</span></div>
+            <div class="vision-label">Gesture → Text</div>
+          </div>
+          <div class="project-body">
+            <p class="project-kind">Computer vision · Real-time classification</p>
+            <h3>Sign Language Interpreter</h3>
+            <p>Convert live webcam gestures into text with hand-landmark features.</p>
+            <ul class="tags" aria-label="Key technologies"><li>MediaPipe</li><li>OpenCV</li><li>scikit-learn</li></ul>
+            <details><summary>Project details <span aria-hidden="true">↗</span></summary>
+              <div class="details-content">
+                <p>I collected a labeled gesture dataset, extracted hand landmarks with MediaPipe, and trained a classifier to turn recognized webcam gestures into text.</p>
+                <p>I tested classification across different lighting conditions and hand positions.</p>
+                <p><strong>Stack:</strong> Python, OpenCV, MediaPipe, scikit-learn.</p>
+              </div>
+            </details>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about wrap" id="about" aria-labelledby="about-title">
+      <p class="kicker">About</p>
+      <div class="section-heading">
+        <h2 id="about-title">What I bring</h2>
+        <p>I’m a Computer Science undergraduate interested in applying Python, SQL, and AI APIs to operational workflows.</p>
+      </div>
+      <div class="skills-grid">
+        <article><h3>AI engineering</h3><p>RAG, Groq LLM APIs, text embeddings, ChromaDB, semantic search, Python, FastAPI, REST APIs.</p></article>
+        <article><h3>Applied ML</h3><p>scikit-learn, XGBoost, Isolation Forest, SHAP, pandas, NumPy, model training and evaluation.</p></article>
+        <article><h3>Computer vision &amp; data</h3><p>OpenCV, MediaPipe, feature extraction, labeled datasets, and gesture classification.</p></article>
+        <article><h3>Automation &amp; web</h3><p>JavaScript, Java, React, Vite, Chrome Extensions API, Python, SQL, and Git.</p></article>
+      </div>
+      <div class="background-grid">
+        <article>
+          <h3>Education</h3>
+          <strong>Bennett University</strong>
+          <p>B.Tech. in Computer Science and Engineering (AI &amp; Machine Learning)</p>
+          <p class="muted">Greater Noida, India · 2024–2028 (expected)</p>
+          <p class="coursework">Coursework includes data structures and algorithms, database management systems, software engineering, machine learning, artificial intelligence, probability and statistics.</p>
+        </article>
+        <article>
+          <h3>Certifications &amp; virtual experience</h3>
+          <ul class="credentials">
+            <li><strong>Oracle Cloud Infrastructure AI Foundations</strong><span>Oracle</span></li>
+            <li><strong>AWS Cloud Practitioner</strong><span>Amazon Web Services</span></li>
+            <li><strong>Google Data Analytics Certificate</strong><span>Google / Coursera</span></li>
+            <li><strong>Software Engineering Virtual Experience</strong><span>Electronic Arts / Forage</span></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact wrap" id="contact" aria-labelledby="contact-title">
+      <div class="contact-inner">
+        <p class="kicker">Contact</p>
+        <h2 id="contact-title">Let’s build<br>something useful.</h2>
+        <p>I’m open to conversations about AI internships, automation projects, and collaborations.</p>
+        <div class="contact-links">
+          <a class="button main-button" href="https://linkedin.com/in/prateek-kumar-1875b9320">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
+          <a class="button" href="https://github.com/Prateek-xav">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer wrap"><span>Prateek Kumar</span><a href="#home">Back to top ↑</a></footer>
+  <dialog id="project-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-top"><p class="project-kind" id="dialog-kind"></p><button type="button" id="dialog-close" aria-label="Close project details">×</button></div>
+    <h2 id="dialog-title"></h2>
+    <div id="dialog-content"></div>
+  </dialog>
+  <div id="cursor-halo" aria-hidden="true"></div>
+</body>
+</html>
